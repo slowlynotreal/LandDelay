@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <meta name="theme-color" content="#14213a">
+  <meta name="description" content="LandPulse — interactive prototype for early detection of land acquisition delays, Team Byte Force, SIH26017.">
+  <title>LandPulse · Land Acquisition Intelligence</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#overview" aria-label="LandPulse home">
+      <span class="brand-mark"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M6 13 20 5l14 8v16l-14 8L6 29z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m6 13 14 8 14-8M20 21v16M13 9l14 8v16" stroke="currentColor" stroke-width="1.5" opacity=".75"/><path d="m8 24 7-5 5 3 5-10 7 4" stroke="#67e8cb" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span><strong>LandPulse<span class="brand-dot">.</span></strong><small>Acquisition intelligence</small></span>
+    </a>
+    <div class="workspace-label"><span class="workspace-icon">BF</span><span><strong>Team Byte Force</strong><small>SIH26017 · Prototype</small></span></div>
+    <nav id="nav" aria-label="Main navigation"></nav>
+    <div class="sidebar-bottom">
+      <div class="demo-note"><span id="demoIcon"></span><div><strong>Demonstration mode</strong><p>Illustrative data only. No live government connection.</p></div></div>
+      <div class="sidebar-footer">Project Work · Phase I<br><span>Smart India Hackathon</span></div>
+    </div>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <div class="top-left"><button id="mobileMenu" class="icon-button mobile-menu" aria-label="Toggle menu" aria-expanded="false"></button><div class="crumb"><span>LandPulse</span><span class="crumb-divider">/</span><strong id="crumb">Overview</strong></div></div>
+      <div class="top-actions"><span class="demo-pill"><i></i> Demo workspace</span><button id="notificationButton" class="icon-button notify" aria-label="View alerts"><span id="bellIcon"></span><span id="notificationDot" class="notification-dot"></span></button><span class="top-separator"></span><div class="avatar" title="Demo administrator">AD</div><div class="profile-label"><strong>Administrator</strong><span>Demo account</span></div></div>
+    </header>
+    <main id="content" class="content" tabindex="-1"></main>
+    <footer class="main-footer"><span>LandPulse · Team Byte Force</span><span>SIH26017 • Decision support prototype</span></footer>
+  </div>
+</div>
+<div class="overlay" id="overlay" hidden></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Project details" hidden></aside>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
